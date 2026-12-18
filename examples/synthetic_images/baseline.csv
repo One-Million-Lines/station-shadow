@@ -1,0 +1,17 @@
+inspection_id,part_id,station,variant,label,split,model_version,score,latency_ms,evidence_ref,image_sha256
+matte-00,HOUSING-matte-00,ST-01,matte,good,test,full-field-v1,0.01767677,26,examples/synthetic_images/matte-00.png,e16db1a763c875ae8c891ddeca1ef0d2bd4af03dc20cd9c24382d8cf1f511012
+matte-01,HOUSING-matte-01,ST-01,matte,good,test,full-field-v1,0.01685606,26,examples/synthetic_images/matte-01.png,6e5a6ba5e177e303735c3976f3d27a300d30ab234fa9e7539dcbb5026cfed044
+matte-02,HOUSING-matte-02,ST-01,matte,good,test,full-field-v1,0.01755051,26,examples/synthetic_images/matte-02.png,038e53e8f30f4f7a7f9833f590c7ec7c2db2fa933693ec180d8b8f7bde5ee2fb
+matte-03,HOUSING-matte-03,ST-01,matte,good,test,full-field-v1,0.01748737,26,examples/synthetic_images/matte-03.png,9eba5a54bb9a7bc7d9c8748275bd3f3b4d2316409f3af2481e833142fa30e383
+matte-04,HOUSING-matte-04,ST-01,matte,defective,test,full-field-v1,0.32695707,26,examples/synthetic_images/matte-04.png,ea492ea62b92c15e8c1b4afb063a83c141e9f11b8d11b97f3381772bcc9516a0
+matte-05,HOUSING-matte-05,ST-01,matte,defective,test,full-field-v1,0.31212121,26,examples/synthetic_images/matte-05.png,abdd3fc3c5bc35de875c2114ed7bf19de2eb8f5d553ece94a04c40f05ae44c21
+matte-06,HOUSING-matte-06,ST-01,matte,defective,test,full-field-v1,0.29968434,26,examples/synthetic_images/matte-06.png,78f706ffac100ec8301737338fdf8a32ba4b712efcb7d104c004e91e2fb37985
+matte-07,HOUSING-matte-07,ST-01,matte,defective,test,full-field-v1,1.00000000,26,examples/synthetic_images/matte-07.png,9c855b2b2611712af0159dae9bced5aa320c6aa7bd271ba2bf1037b63786024c
+gloss-00,HOUSING-gloss-00,ST-02,gloss,good,test,full-field-v1,0.01698232,26,examples/synthetic_images/gloss-00.png,d17989a26834f68c9962e650d1cf401fca852fc7f415f684f41dcd506560b71e
+gloss-01,HOUSING-gloss-01,ST-02,gloss,good,test,full-field-v1,0.01717172,26,examples/synthetic_images/gloss-01.png,e5997daac74a5856f9adc48a3cd67abbc85b24fb91c489f984e55055eb250d0c
+gloss-02,HOUSING-gloss-02,ST-02,gloss,good,test,full-field-v1,0.01729798,26,examples/synthetic_images/gloss-02.png,f30f9fcc4938ed67e9960399f32d420f850c9f85a5c3989a02fcdbc0c56dd2a4
+gloss-03,HOUSING-gloss-03,ST-02,gloss,good,test,full-field-v1,0.01704545,26,examples/synthetic_images/gloss-03.png,d08b3b4306fb1b4ec9ee6d03a82df2ae8b113143c2b94adc3c59737d8f646443
+gloss-04,HOUSING-gloss-04,ST-02,gloss,defective,test,full-field-v1,1.00000000,26,examples/synthetic_images/gloss-04.png,7967d13932f81b4af14064d60a046fb5366921d9f0b7ca5685cbec58e5e5ee04
+gloss-05,HOUSING-gloss-05,ST-02,gloss,defective,test,full-field-v1,0.99154040,26,examples/synthetic_images/gloss-05.png,408a8bfe903b972e3fe30100fe750413b4fa94e62c8f53626ed76c597cc44dcc
+gloss-06,HOUSING-gloss-06,ST-02,gloss,defective,test,full-field-v1,0.97689394,26,examples/synthetic_images/gloss-06.png,2172746cf5533230498351f8cb758ee51ac7041fc44e24cf0b052d5b61fe85fd
+gloss-07,HOUSING-gloss-07,ST-02,gloss,defective,test,full-field-v1,1.00000000,26,examples/synthetic_images/gloss-07.png,2a9a28d7bc460ba10d4ba9e64ea8563a4eff2251feaf43716a3b5b3350daaf53

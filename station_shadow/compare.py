@@ -121,7 +121,7 @@ def compare(baseline_path: Path, candidate_path: Path, policy_path: Path, output
     extra = sorted(candidate.keys() - baseline.keys())
     for key in sorted(baseline.keys() & candidate.keys()):
         a, b = baseline[key], candidate[key]
-        if any(a[field] != b[field] for field in CONTEXT):
+        if any(a[field] != b[field] for field in CONTEXT) or a.get("image_sha256", "") != b.get("image_sha256", ""):
             mismatches.append(key)
             continue
         pairs.append((a, b))
@@ -129,7 +129,7 @@ def compare(baseline_path: Path, candidate_path: Path, policy_path: Path, output
             disagreements.append({"inspection_id": key, "part_id": a["part_id"], "station": a["station"],
                                   "variant": a["variant"], "label": a["label"], "baseline_route": a["route"],
                                   "candidate_route": b["route"], "baseline_score": a["score"], "candidate_score": b["score"],
-                                  "evidence_ref": a.get("evidence_ref", "")})
+                                  "evidence_ref": a.get("evidence_ref", ""), "image_sha256": a.get("image_sha256", "")})
     grouped = defaultdict(list)
     for pair in pairs:
         row = pair[0]

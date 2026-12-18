@@ -20,6 +20,7 @@ python -m station_shadow compare examples/baseline.csv examples/passing.csv --po
 # Rehearse an artifact pointer switch and restore the baseline
 python -m station_shadow rehearse examples/baseline.csv examples/passing.csv --policy examples/policy.json --out output/rollback
 
+python -m pip install -r requirements-test.txt
 python -m unittest discover -s tests -v
 ```
 
@@ -60,6 +61,25 @@ Run both model artifacts against the same frozen set of frames, with identical i
 The rollback command rehearses promotion and restoration of a local, content-hashed **prediction artifact pointer** after a passing report. The original digest and restored pointer are verified. It does not replace production inference artifacts or communicate with factory equipment.
 
 This is an evaluation/decision tool. All built-in examples contain synthetic prediction data. A passing sample gate does not establish production readiness, especially where rare defects have limited verified support. Run a representative shadow validation on the intended equipment before deciding whether to deploy.
+
+## Paired housing image replay
+
+| Matte housing subtle abrasion | Gloss housing right-edge abrasion |
+| --- | --- |
+| ![Matte housing subtle abrasion](examples/synthetic_images/matte-04.png) | ![Gloss housing right-edge abrasion](examples/synthetic_images/gloss-07.png) |
+
+Two variant references and 16 held-out plastic housing captures are processed by two classical image scoring configurations. Candidate preprocessing crops the glossy station's right edge, causing an otherwise improving candidate to miss one defect. The gate blocks the regression and checks for disagreement in reported frame SHA-256. Timing values are illustrative and do not measure inference latency.
+
+All images are deterministic, procedurally generated test fixtures with explicit expected results. They do not represent photographs of customer equipment. The images, manifest and generation script are committed to the repository.
+
+```bash
+python -m pip install -r requirements-test.txt
+python examples/replay_synthetic_images.py --out output/housing-scores
+python -m station_shadow compare output/housing-scores/baseline.csv output/housing-scores/candidate.csv --policy examples/synthetic_images/policy.json --out output/housing-report
+python -m unittest discover -s tests -v
+```
+
+The source generator can be run with `python -m examples.generate_synthetic_images` from the repository root. Existing committed fixtures can be tested without regenerating them. See the manifest under `examples/synthetic_images/` for sample-level context and expected results.
 
 ## License
 

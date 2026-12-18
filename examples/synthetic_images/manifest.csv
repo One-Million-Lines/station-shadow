@@ -1,0 +1,17 @@
+inspection_id,part_id,station,variant,label,image,reference,split
+matte-00,HOUSING-matte-00,ST-01,matte,good,matte-00.png,reference-matte.png,test
+matte-01,HOUSING-matte-01,ST-01,matte,good,matte-01.png,reference-matte.png,test
+matte-02,HOUSING-matte-02,ST-01,matte,good,matte-02.png,reference-matte.png,test
+matte-03,HOUSING-matte-03,ST-01,matte,good,matte-03.png,reference-matte.png,test
+matte-04,HOUSING-matte-04,ST-01,matte,defective,matte-04.png,reference-matte.png,test
+matte-05,HOUSING-matte-05,ST-01,matte,defective,matte-05.png,reference-matte.png,test
+matte-06,HOUSING-matte-06,ST-01,matte,defective,matte-06.png,reference-matte.png,test
+matte-07,HOUSING-matte-07,ST-01,matte,defective,matte-07.png,reference-matte.png,test
+gloss-00,HOUSING-gloss-00,ST-02,gloss,good,gloss-00.png,reference-gloss.png,test
+gloss-01,HOUSING-gloss-01,ST-02,gloss,good,gloss-01.png,reference-gloss.png,test
+gloss-02,HOUSING-gloss-02,ST-02,gloss,good,gloss-02.png,reference-gloss.png,test
+gloss-03,HOUSING-gloss-03,ST-02,gloss,good,gloss-03.png,reference-gloss.png,test
+gloss-04,HOUSING-gloss-04,ST-02,gloss,defective,gloss-04.png,reference-gloss.png,test
+gloss-05,HOUSING-gloss-05,ST-02,gloss,defective,gloss-05.png,reference-gloss.png,test
+gloss-06,HOUSING-gloss-06,ST-02,gloss,defective,gloss-06.png,reference-gloss.png,test
+gloss-07,HOUSING-gloss-07,ST-02,gloss,defective,gloss-07.png,reference-gloss.png,test

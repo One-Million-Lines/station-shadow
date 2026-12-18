@@ -2,7 +2,7 @@
 
 Both CSVs require inspection_id, part_id, station, variant, model_version, split, score, label, latency_ms. Optional evidence_ref and other context are retained in source files. One model version and one split per file are required. Scores are in [0, 1] with higher values indicating an anomaly. Labels are good, defective or unknown. Each inspection ID must be unique.
 
-Join by inspection_id, then verify matching part, station, variant, split and label. Any mismatch, baseline-only frame or candidate-only frame blocks the gate. Missing or invalid scores or timings are inference errors and block the gate. A mismatch is also visible in the JSON report.
+Join by inspection_id, then verify matching part, station, variant, split and label. Any mismatch, baseline-only frame or candidate-only frame blocks the gate. When image_sha256 is provided, both exports must declare the same digest for the paired image. The engine checks reported digest equality; the accompanying synthetic image replay computes it directly from PNG bytes. Missing or invalid scores or timings are inference errors and block the gate. A mismatch is also visible in the JSON report.
 
 For the same paired sample, compare overall metrics and each station/variant group.
 

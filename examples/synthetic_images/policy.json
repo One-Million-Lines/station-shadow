@@ -1,0 +1,11 @@
+{
+  "version": "synthetic-crop-regression",
+  "review_at": 0.4,
+  "reject_at": 0.8,
+  "max_recall_drop": 0,
+  "max_false_reject_increase": 0,
+  "max_review_increase": 0.5,
+  "max_p95_ms": 100,
+  "min_defective": 4,
+  "min_good": 4
+}

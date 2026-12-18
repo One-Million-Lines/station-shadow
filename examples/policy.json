@@ -1,0 +1,11 @@
+{
+  "version": "release-v1",
+  "review_at": 0.4,
+  "reject_at": 0.8,
+  "max_recall_drop": 0.0,
+  "max_false_reject_increase": 0.0,
+  "max_review_increase": 0.05,
+  "max_p95_ms": 50,
+  "min_defective": 5,
+  "min_good": 20
+}
